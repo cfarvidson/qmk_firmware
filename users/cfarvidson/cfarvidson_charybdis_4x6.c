@@ -58,6 +58,7 @@ combo_t key_combos[COMBO_COUNT] = {
     [CV_PASTE] = COMBO(paste_combo, HC_PASTE),
     [XV_PASTE_MATCH] = COMBO(paste_match_combo, HC_PASTE_MATCH_ALL),
     [ZV_SELECT_ALL] = COMBO(select_all_combo, HC_SELECT_ALL),
+    [FJ_CAPS_WORD] = COMBO(caps_word_combo, CW_TOGG),
 };
 
 /* Using shared SHIFT/ALT tapping terms from userspace config.h */

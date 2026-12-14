@@ -44,6 +44,10 @@
 #define SPECULATIVE_HOLD
 #define CHORDAL_HOLD
 
+/* Combos */
+#define COMBO_TERM_PER_COMBO
+#define CAPS_WORD_COMBO_TERM 30
+
 /* Auto Shift */
 #define NO_AUTO_SHIFT_ALPHA
 #define AUTO_SHIFT_TIMEOUT TAPPING_TERM
@@ -64,7 +68,7 @@
 #    define MASTER_RIGHT
 #    define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_LED 17U
 #    define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_TIMEOUT 1000U
-#    define COMBO_COUNT 5
+#    define COMBO_COUNT 6
 
 /* OS selection for Charybdis keymap logic */
 #    ifndef MAC

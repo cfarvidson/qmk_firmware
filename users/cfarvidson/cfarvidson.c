@@ -20,6 +20,15 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     return true;
 }
 
+#ifdef COMBO_TERM_PER_COMBO
+uint16_t get_combo_term(uint16_t combo_index, combo_t *combo) {
+    if (combo->keycode == CW_TOGG) {
+        return CAPS_WORD_COMBO_TERM;
+    }
+    return COMBO_TERM;
+}
+#endif
+
 #ifdef CAPS_WORD_ENABLE
 bool caps_word_press_user(uint16_t keycode) {
     switch (keycode) {

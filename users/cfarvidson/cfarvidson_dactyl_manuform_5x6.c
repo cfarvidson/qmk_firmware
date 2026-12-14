@@ -16,7 +16,7 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
 }
 
 #ifndef COMBO_COUNT
-#    define COMBO_COUNT 5
+#    define COMBO_COUNT 6
 #endif
 
 combo_t key_combos[COMBO_COUNT] = {
@@ -25,6 +25,7 @@ combo_t key_combos[COMBO_COUNT] = {
     [CV_PASTE] = COMBO(paste_combo, LGUI(KC_V)),
     [XV_PASTE_MATCH] = COMBO(paste_match_combo, LGUI(LSA(KC_V))),
     [ZV_SELECT_ALL] = COMBO(select_all_combo, LGUI(KC_A)),
+    [FJ_CAPS_WORD] = COMBO(caps_word_combo, CW_TOGG),
 };
 
 #define CC_Q LT(_Q, KC_Q)

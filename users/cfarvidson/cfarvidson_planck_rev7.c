@@ -25,6 +25,7 @@ combo_t key_combos[] = {
     [CV_PASTE] = COMBO(paste_combo, LGUI(KC_V)),
     [XV_PASTE_MATCH] = COMBO(paste_match_combo, LGUI(LSA(KC_V))),
     [ZV_SELECT_ALL] = COMBO(select_all_combo, LGUI(KC_A)),
+    [FJ_CAPS_WORD] = COMBO(caps_word_combo, CW_TOGG),
 };
 
 
