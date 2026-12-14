@@ -7,7 +7,9 @@
 
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
 #ifdef SHIFT_ONCE_ENABLE
-    process_shift_once(keycode, record);
+    if (!process_shift_once(keycode, record)) {
+        return false;
+    }
 #endif
     switch (keycode) {
         case AP_GLOB:
